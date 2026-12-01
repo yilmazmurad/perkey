@@ -1,0 +1,19 @@
+[package]
+name = "perkey"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Runtime-agnostic, zero-dependency async per-key mutex and per-key semaphore for Rust"
+license = "MIT"
+repository = "https://github.com/yilmazmurad/perkey"
+readme = "README.md"
+keywords = ["async", "mutex", "semaphore", "keyed", "runtime-agnostic"]
+categories = ["asynchronous", "concurrency"]
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+futures-executor = { version = "0.3", features = ["thread-pool"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+smol = "2"
